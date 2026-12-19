@@ -1,0 +1,10 @@
+n = 35, tepat waktu = 19; Newton-Raphson konvergen dalam 7 iterasi
+LL(konstanta saja) = -24.1314, LL(model) = -17.0435
+Uji rasio likelihood G = 2(LL - LL0) = 14.1759, db = 3, p = 0.0027   (jurnal: p = 0,003)
+Prediktor                           b      SE  Wald z       p  OR = e^b   IK 95% OR
+Konstanta                      2.1228  1.2169   1.744  0.0811     8.354   0.769 - 90.727
+Menunda persiapan (1 = ya)    -1.9163  0.8827  -2.171  0.0299     0.147   0.026 - 0.830
+Jarak tempuh (km)             -0.1892  0.0926  -2.043  0.0410     0.828   0.690 - 0.992
+Kendaraan pribadi (1 = ya)     1.7147  0.9552   1.795  0.0726     5.555   0.854 - 36.123
+Pseudo R^2 McFadden = 0.2937; ketepatan klasifikasi = 77.1%
+(jurnal: menunda persiapan p = 0,028; OR = 0,196)

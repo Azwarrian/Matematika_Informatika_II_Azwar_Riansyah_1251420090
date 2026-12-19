@@ -1,0 +1,15 @@
+p = [10, 30, 5, 60, 20]
+Tabel m[i][j] (biaya minimum mengalikan Ai..Aj):
+         0    1500    4500    8500
+         -       0    9000    9000
+         -       -       0    6000
+         -       -       -       0
+Urutan optimal: ((A1 x A2) x (A3 x A4)) dengan 8,500 perkalian skalar
+  (A1 x (A2 x (A3 x A4)))      biaya  15,000 perkalian | waktu   0.72 ms
+  (A1 x ((A2 x A3) x A4))      biaya  51,000 perkalian | waktu   2.26 ms
+  ((A1 x A2) x (A3 x A4))      biaya   8,500 perkalian | waktu   0.37 ms
+  ((A1 x (A2 x A3)) x A4)      biaya  39,000 perkalian | waktu   1.89 ms
+  (((A1 x A2) x A3) x A4)      biaya  16,500 perkalian | waktu   0.74 ms
+Jumlah urutan kurung = 5 (Catalan C(3)); selisih maks hasil kali = 1.1e-13 (hasil sama)
+Kesimpulan: urutan kurung tidak mengubah hasil, tetapi sangat mengubah jumlah perkalian dan
+waktu komputasi. Pemrograman dinamis menemukan urutan termurah dalam O(n^3).

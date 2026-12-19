@@ -1,0 +1,5 @@
+Kasur : alpha terbaik 0.3 | MAD 3.01 | MSE 16.32 | MAPE 14.64% | ramalan Feb 2023 = 23.65   (jurnal: alpha 0.3, ramalan 23.65)
+Lemari: alpha terbaik 0.2 | MAD 2.83 | MSE 13.62 | MAPE 16.59% | ramalan Feb 2023 = 18.36   (jurnal: alpha 0.2, ramalan 18.35)
+Meja  : alpha terbaik 0.3 | MAD 3.40 | MSE 17.27 | MAPE 17.35% | ramalan Feb 2023 = 25.77   (jurnal: alpha 0.3, ramalan 25.8)
+Kursi : alpha terbaik 0.2 | MAD 4.13 | MSE 28.79 | MAPE 15.82% | ramalan Feb 2023 = 27.57   (jurnal: -)
+Bobot data lama meluruh eksponensial: w_k = alpha (1 - alpha)^k, contoh alpha 0.3 -> [0.3, 0.21, 0.147, 0.103, 0.072]

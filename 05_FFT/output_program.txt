@@ -1,0 +1,5 @@
+30 rekaman, fs = 8000 Hz, N = 4096, resolusi frekuensi fs/N = 1.95 Hz
+Aturan: f dominan < 165 Hz = Pria, 165-255 Hz = Wanita, > 255 Hz = Anak
+Rata-rata selisih f dominan vs F0 sebenarnya = 0.51 Hz
+Akurasi identifikasi = 30/30 = 100.0%
+N = 1024: selisih maks FFT vs DFT = 6.6e-11 | waktu DFT 198 ms, FFT 1.5 ms (128x lebih cepat)

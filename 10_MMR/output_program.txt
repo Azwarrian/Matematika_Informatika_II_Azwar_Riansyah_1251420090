@@ -1,0 +1,9 @@
+Relevansi saja (lambda = 1): kalimat [1, 3, 10, 5, 4], informasi berbeda 3 dari 11, redundansi (rata-rata cosine antar kalimat) 0.388
+MMR (lambda = 0,7): kalimat [1, 5, 4, 11, 2], informasi berbeda 5 dari 11, redundansi (rata-rata cosine antar kalimat) 0.084
+
+Ringkasan MMR (urut sesuai posisi di berita):
+  (1) Banjir merendam ribuan rumah warga di Jakarta Timur sejak Sabtu dini hari hingga Minggu pagi.
+  (2) Banjir yang merendam ribuan rumah dipicu hujan deras dan luapan Sungai Ciliwung.
+  (4) Ketinggian banjir yang merendam rumah warga Jakarta Timur mencapai atap.
+  (5) Ribuan warga Jakarta Timur mengungsi karena rumah mereka direndam banjir.
+  (11) Banjir yang merendam ribuan rumah di Jakarta Timur juga melumpuhkan jalan utama.
