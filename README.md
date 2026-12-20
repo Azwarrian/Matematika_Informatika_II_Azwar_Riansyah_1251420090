@@ -1,4 +1,4 @@
-# Matfor2Rev
+# Matematika Informatika II Azwar Riansyah 1251420090 
 ## Isi setiap folder
 
 | File | Isi |
