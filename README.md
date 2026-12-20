@@ -14,6 +14,7 @@ Total kode turun dari ±10.400 baris menjadi ±2.700 baris (75–150 baris per a
 | `main.py` | Kode ringkas: data studi kasus sesuai jurnal → algoritma → hasil → 1 grafik |
 | `grafik_*.png` | Satu grafik yang paling menggambarkan hasil algoritma dan mendukung jurnal |
 | `output_program.txt` | Salinan teks keluaran `main.py` |
+| `perhitungan_manual.pdf` | Perhitungan manual langkah demi langkah dengan contoh kecil (Azwar Riansyah, 3D 1251420090) |
 
 ## Cara membaca kode
 
@@ -33,10 +34,42 @@ Pola umumnya: **BAGIAN 1** data → **BAGIAN 2–3** rumus/algoritma → **BAGIA
 
 ```bash
 pip install -r requirements.txt        # hanya matplotlib
-python run_all.py                      # jalankan ke-25 program (±30 detik), grafik & output tersimpan
-python run_all.py 05 24                # hanya folder yang diawali 05 dan 24
-cd 15_Teori_Bayes && python main.py    # atau satu folder saja (grafik juga tampil di layar)
+cd 15_Teori_Bayes && python main.py    # jalankan satu folder; grafik tampil dan tersimpan di folder itu
 ```
+
+## Perhitungan manual
+
+Setiap folder berisi `perhitungan_manual.pdf` dengan format: nama dan kelas/NIM di atas, judul, contoh soal,
+lalu langkah pengerjaan beserta rumus dan angkanya. Contoh yang dipakai sengaja kecil agar bisa dihitung
+dengan tangan atau kalkulator; beberapa memakai data yang sama persis dengan program.
+
+| No | Contoh perhitungan manual |
+|---|---|
+| 01 | 4 piksel (1 band), 2 kelas: $d_{ij}$, keanggotaan fuzzy $u_{ij}$, pusat & varians baru, prior HMRF mengubah label |
+| 02 | 6 harga rumah, 2 segmen: E-step, M-step, log-likelihood, pemilihan K dengan BIC |
+| 03 | 3 foto 4 piksel: wajah rata-rata, $L = AA^T$, iterasi daya, eigenface, pengenalan foto uji |
+| 04 | 4 wilayah, 2 indikator: pusat klaster, jarak, fungsi objektif, keanggotaan baru, PCI |
+| 05 | Sinyal 4 sampel: DFT langsung vs FFT butterfly, frekuensi dominan 200 Hz |
+| 06 | Citra 4×4: DFT 2-D, sisip 1 bit di magnitudo, invers DFT, ekstraksi, PSNR |
+| 07 | 10 dokumen: TP/FP/FN, precision, recall, F1, pengaruh ambang, rata-rata kata kunci |
+| 08 | Citra 3×3 tahun 2015 & 2020: NDVI tiap piksel, kelas, luas, perubahan lahan hijau |
+| 09 | 8 titik: undian lapisan, penyisipan, graf 2 lapisan, pencarian greedy vs brute force |
+| 10 | Berita 5 kalimat: TF-IDF, cosine, MMR λ = 0,7 vs relevansi saja |
+| 11 | Citra 3×3 gelap: konstanta c, transformasi log tiap piksel, rata-rata & kontras |
+| 12 | Penjualan kasur 6 bulan (data program), α = 0,3: ramalan, MAD, MSE, MAPE |
+| 13 | p = [10, 30, 5, 60, 20] (contoh jurnal): tabel m dan s, kurung optimal 8 500 perkalian |
+| 14 | Banyak password n^L, waktu brute force, entropi, permutasi, kombinasi, inklusi-eksklusi |
+| 15 | Nilai Bayes 5 langkah (72,80%, sama dengan program) + posterior 3 penyakit × 4 gejala |
+| 16 | 3 platform streaming: π(1), π(2), steady state dengan substitusi |
+| 17 | Data kedatangan program: uji Poisson chi-kuadrat, M/M/1 dan M/M/2, biaya optimal 2 loket |
+| 18 | 11 aktivitas proyek (data program): t_e, varians, jalur kritis, Z, peluang 85,84% |
+| 19 | Kunci [[3,2],[5,7]]: Euclid diperluas, K⁻¹ mod 256, enkripsi & dekripsi satu pasang piksel |
+| 20 | Matriks AHP jurnal: normalisasi, bobot, λ_max, CI, CR, skor pendaftar |
+| 21 | Matriks 2×2: M1–M7 Strassen vs cara biasa, tabel jumlah perkalian |
+| 22 | 4 abstrak: TF, DF, IDF, bobot, cosine, tingkat kemiripan |
+| 23 | Sistem 3 persamaan (data program): eliminasi maju, substitusi balik, solusi (2, 3, 4) |
+| 24 | 16 mahasiswa, 1 prediktor: iterasi Newton-Raphson, uji G, uji Wald, odds ratio |
+| 25 | 5 VM latih: rata-rata, kovarians, invers, log p univariat vs multivariat untuk 3 VM |
 
 ## Daftar algoritma, studi kasus, dan grafik yang dipilih
 
@@ -72,9 +105,8 @@ Tautan lengkap tiap jurnal ada di komentar pembuka setiap `main.py`.
 
 ## Penyederhanaan dibanding repo sumber
 
-- Hanya studi kasus jurnal yang dipertahankan; contoh perhitungan manual (BAGIAN A di repo sumber) tidak
-  diulang, kecuali di `13` (contoh p = [10, 30, 5, 60, 20]) dan `23` (sistem 3 persamaan) yang memang
-  menjadi kasus utamanya.
+- Kode hanya memuat studi kasus jurnal; contoh perhitungan kecil ditulis terpisah di
+  `perhitungan_manual.pdf` di setiap folder.
 - Data studi kasus tetap **SIMULASI**. Folder 12, 13, 14, 15, 16, 17, 18, 20, 24 memakai data/seed/rumus yang sama dengan
   repo sumber sehingga angka utamanya sama; folder lain memakai simulasi yang lebih kecil sehingga angkanya sedikit
   berbeda, tetapi kesimpulannya sama.
