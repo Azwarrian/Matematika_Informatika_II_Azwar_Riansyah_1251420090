@@ -1,0 +1,15 @@
+  A Analisis kebutuhan      a= 3 m= 5 b=10 | te= 5.500 var=1.361 ES= 0.00 slack= 0.00
+  B Desain sistem           a= 4 m= 6 b=12 | te= 6.667 var=1.778 ES= 5.50 slack= 0.00
+  C Desain basis data       a= 2 m= 4 b= 8 | te= 4.333 var=1.000 ES= 5.50 slack= 4.33
+  D Desain UI/UX            a= 3 m= 5 b= 9 | te= 5.333 var=1.000 ES=12.17 slack= 0.00
+  E Coding backend          a=10 m=15 b=26 | te=16.000 var=7.111 ES=12.17 slack= 2.00
+  F Coding frontend         a= 8 m=12 b=20 | te=12.667 var=4.000 ES=17.50 slack= 0.00
+  G Integrasi API           a= 3 m= 5 b=10 | te= 5.500 var=1.361 ES=30.17 slack= 0.00
+  H Pengujian               a= 4 m= 7 b=14 | te= 7.667 var=2.778 ES=35.67 slack= 0.00
+  I Perbaikan bug           a= 2 m= 4 b= 9 | te= 4.500 var=1.361 ES=43.33 slack= 0.00
+  J Dokumentasi             a= 3 m= 5 b= 8 | te= 5.167 var=0.694 ES=28.17 slack=14.50
+  K Deployment & pelatihan  a= 1 m= 2 b= 4 | te= 2.167 var=0.250 ES=47.83 slack= 0.00
+Jalur kritis: A - B - D - F - G - H - I - K; TE = 50.000 hari, sigma = 3.727 hari
+P(selesai <= 54 hari) = Phi((54 - 50.000) / 3.727) = Phi(1.073) = 0.8584
+Monte Carlo 20000 kali: rata-rata 50.65 hari, P(T <= 54) = 0.8206
+Kesimpulan: durasi proyek adalah variabel acak kontinu; peluangnya = luas di bawah kurva normal.

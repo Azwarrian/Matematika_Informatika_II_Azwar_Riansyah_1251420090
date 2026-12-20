@@ -1,0 +1,6 @@
+c = 255 / log10(256) = 105.8865;  contoh: r = 10 -> s = 110, r = 50 -> s = 181, r = 200 -> s = 244
+Citra              rata-rata kontras(sd) %piksel<50  entropi
+Citra gelap            28.73       13.56       95.3    5.576
+Transformasi log      149.11       28.41        0.3    5.554
+Kesimpulan: kurva log curam untuk r kecil, sehingga perbedaan antar piksel gelap
+diregangkan dan detail citra gelap kembali terlihat.
