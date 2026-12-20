@@ -1,12 +1,4 @@
 # Matfor2Rev
-Pengerjaan Matfor yang codingannya diperpendek dan visual grafik dijadikan satu saja
-
-Versi ringkas dari 25 program UAS Matematika Informatika II di repo
-[MATFOR-NO-LIBRARY](https://github.com/Azwarrian/MATFOR-NO-LIBRARY) (repo sumber tidak diubah).
-Semua hitungan ditulis dengan **Python murni tanpa NumPy**; **matplotlib** hanya dipakai untuk menggambar grafik.
-
-Total kode turun dari ±10.400 baris menjadi ±2.700 baris (75–150 baris per algoritma).
-
 ## Isi setiap folder
 
 | File | Isi |
@@ -102,20 +94,3 @@ dengan tangan atau kalkulator; beberapa memakai data yang sama persis dengan pro
 | 25 | `25_Log_Multivariate` | Deteksi anomali VM multi-tenant (Patil & Kale, 2023) | Data uji + batas keputusan model univariat vs multivariat | 137 |
 
 Tautan lengkap tiap jurnal ada di komentar pembuka setiap `main.py`.
-
-## Penyederhanaan dibanding repo sumber
-
-- Kode hanya memuat studi kasus jurnal; contoh perhitungan kecil ditulis terpisah di
-  `perhitungan_manual.pdf` di setiap folder.
-- Data studi kasus tetap **SIMULASI**. Folder 12, 13, 14, 15, 16, 17, 18, 20, 24 memakai data/seed/rumus yang sama dengan
-  repo sumber sehingga angka utamanya sama; folder lain memakai simulasi yang lebih kecil sehingga angkanya sedikit
-  berbeda, tetapi kesimpulannya sama.
-- Beberapa bagian dibuat lebih sederhana agar mudah dijelaskan:
-  - `01` kovarians tiap kelas dibuat diagonal (varians per band) dan citra 60×60 piksel.
-  - `02` hanya model GMM (tanpa pembanding K-Means); jumlah klaster tetap dipilih dengan BIC.
-  - `03` vektor eigen dicari dengan metode pangkat + deflasi (pengganti metode Jacobi).
-  - `06` citra 64×64 dan logo 8×8 bit; pembanding LSB dihapus.
-  - `09` tetangga dipilih M terdekat (Algoritma 3 paper) dan data berdimensi 8.
-  - `10` satu berita contoh (14 kalimat, ditulis sendiri) dengan stemming sederhana.
-  - `25` dua fitur (CPU & jaringan) agar batas keputusan bisa digambar.
-- Folder 15 adalah latihan matematika, bukan alat diagnosis medis.
