@@ -62,6 +62,7 @@ dengan tangan atau kalkulator; beberapa memakai data yang sama persis dengan pro
 | 23 | Sistem 3 persamaan (data program): eliminasi maju, substitusi balik, solusi (2, 3, 4) |
 | 24 | 16 mahasiswa, 1 prediktor: iterasi Newton-Raphson, uji G, uji Wald, odds ratio |
 | 25 | 5 VM latih: rata-rata, kovarians, invers, log p univariat vs multivariat untuk 3 VM |
+| 26 | Grid 4×4: iterasi A* (f = g + h), jalur & waypoint, satu langkah APF (gain sigmoid, gaya tarik/tolak, posisi baru), minimum lokal |
 
 ## Daftar algoritma, studi kasus, dan grafik yang dipilih
 
@@ -92,5 +93,6 @@ dengan tangan atau kalkulator; beberapa memakai data yang sama persis dengan pro
 | 23 | `23_Eliminasi_Gauss` | Aplikasi SPL eliminasi Gauss (Yusuf dkk., 2024) | Tiga bidang berpotongan di titik solusi (3D) | 91 |
 | 24 | `24_Log_Likelihood` | Regresi logistik ketepatan kehadiran (Mukhlis dkk., 2026) | Kenaikan log-likelihood tiap iterasi Newton-Raphson + uji G | 110 |
 | 25 | `25_Log_Multivariate` | Deteksi anomali VM multi-tenant (Patil & Kale, 2023) | Data uji + batas keputusan model univariat vs multivariat | 137 |
+| 26 | `26_Drone_A_Star_APF` | Jalur drone dengan A* + Artificial Potential Field (Zhao dkk., *Drones* 2026, Scopus Q1) | Peta 200×200 m: jalur A*, lintasan A*-APF, APF murni macet di minimum lokal | 195 |
 
 Tautan lengkap tiap jurnal ada di komentar pembuka setiap `main.py`.
