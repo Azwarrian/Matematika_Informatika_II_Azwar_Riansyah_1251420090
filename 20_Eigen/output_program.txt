@@ -1,8 +1,0 @@
-Kriteria               normalisasi vektor eigen  jurnal
-Pekerjaan orang tua         0.1014       0.1012  0.1014
-Rumah tinggal               0.2743       0.2738  0.2743
-Ekonomi                     0.4389       0.4405  0.4389
-Pendidikan                  0.1854       0.1845  0.1854
-lambda_max = 4.0322 (jurnal 4,0323), CI = 0.0107, CR = 0.0119 -> konsisten
-12 penerima beasiswa (kuota): ['M14', 'M01', 'M02', 'M28', 'M33', 'M18', 'M16', 'M26', 'M39', 'M06', 'M32', 'M38']
-Skor tertinggi 0.8576, batas lolos 0.7146

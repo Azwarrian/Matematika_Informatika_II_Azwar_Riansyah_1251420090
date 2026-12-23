@@ -1,5 +1,0 @@
-Basis pengetahuan: 14 penyakit, 26 gejala, 66 aturan gejala-penyakit
-Uji 30 kasus: diagnosis benar 29/30 = 96.7%   (jurnal: 25/30 = 83,3%)
-Pasien contoh (penyakit sebenarnya P03), gejala: ['G03', 'G04', 'G20', 'G23']
-  P(penyakit|gejala) teratas: P03 59.4%, P13 26.0%, P08 9.9%
-  Nilai Bayes cara jurnal untuk P03 (nilai pakar gejala cocok [0.8, 0.6]) = 0.7280 = 72.80%

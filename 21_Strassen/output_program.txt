@@ -1,9 +1,0 @@
-Tensor perkalian 2x2 berukuran 4x4x4 berisi 8 angka 1 (= 8 perkalian cara biasa)
-Jumlah 7 suku u_r x v_r x w_r Strassen sama dengan tensor tersebut: True  (rank 7)
-n =  64: selisih maks Strassen vs biasa = 2.7e-15 | waktu biasa    9.1 ms, Strassen    9.9 ms
-n = 128: selisih maks Strassen vs biasa = 1.2e-14 | waktu biasa   76.2 ms, Strassen   79.1 ms
-n = 256: selisih maks Strassen vs biasa = 3.2e-14 | waktu biasa  760.5 ms, Strassen  543.1 ms
-  n =    2: perkalian biasa               8 | Strassen               7 | hemat  12.5%
-  n =   64: perkalian biasa         262,144 | Strassen         117,649 | hemat  55.1%
-  n = 1024: perkalian biasa   1,073,741,824 | Strassen     282,475,249 | hemat  73.7%
-  n = 4096: perkalian biasa  68,719,476,736 | Strassen  13,841,287,201 | hemat  79.9%

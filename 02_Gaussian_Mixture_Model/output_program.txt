@@ -1,6 +1,0 @@
-BIC per K: K=1: 2284.6, K=2: 1763.2, K=3: 1568.6, K=4: 1599.2, K=5: 1623.8  -> K terbaik = 3
-  Profil rendah  : 272 rumah | luas ~    75 m2 | harga ~ Rp  1.10 M | bobot pi = 0.487
-  Profil menengah: 180 rumah | luas ~   153 m2 | harga ~ Rp  3.21 M | bobot pi = 0.334
-  Profil tinggi  :  98 rumah | luas ~   327 m2 | harga ~ Rp 10.69 M | bobot pi = 0.179
-  Silhouette = 0.6240 (jurnal: 0,60866 pada data asli)
-  24 rumah punya peluang keanggotaan < 0,8 (berada di perbatasan segmen)

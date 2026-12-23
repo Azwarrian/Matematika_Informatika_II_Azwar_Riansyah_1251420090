@@ -1,7 +1,0 @@
-Citra 64x64, watermark 8x8 = 64 bit, PSNR = 40.80 dB (>= 30 dB: tidak terlihat mata)
-Korelasi watermark asli vs hasil ekstraksi (1 = sama persis):
-  Tanpa serangan          : r = 1.0000
-  Noise Gaussian (sd 5)   : r = 1.0000
-  Kecerahan +30           : r = 1.0000
-  Geser (5, 7) piksel     : r = 1.0000
-  Blur rata-rata 3x3      : r = 0.6403

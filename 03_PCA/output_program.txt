@@ -1,9 +1,0 @@
-Dataset: 8 orang, data latih 48 foto, data uji 32 foto, 576 piksel per foto
-   1 eigenface: variansi tersimpan  37.4%, akurasi pengenalan  43.75%
-   2 eigenface: variansi tersimpan  49.2%, akurasi pengenalan  62.50%
-   3 eigenface: variansi tersimpan  55.7%, akurasi pengenalan  75.00%
-   5 eigenface: variansi tersimpan  66.8%, akurasi pengenalan  81.25%
-  10 eigenface: variansi tersimpan  81.9%, akurasi pengenalan  87.50%
-  15 eigenface: variansi tersimpan  88.6%, akurasi pengenalan  87.50%
-  Tanpa PCA (576 piksel)  : akurasi 90.62%   (jurnal: 82,81% pada wajah asli)
-Kesimpulan: cukup beberapa angka (bobot eigenface) untuk mengenali wajah dengan akurat.

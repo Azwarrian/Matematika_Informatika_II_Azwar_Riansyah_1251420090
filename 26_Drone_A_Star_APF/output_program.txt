@@ -1,5 +1,0 @@
-A*        : 56 simpul jalur, 1290 simpul diperiksa, 26 waypoint setelah dipangkas
-A* (grid) : sampai tujuan, panjang = 326.8 m, total belok = 737.1 derajat, jarak terdekat ke rintangan = 6.00 m
-A*-APF    : sampai tujuan, panjang = 312.5 m, total belok = 286.6 derajat, jarak terdekat ke rintangan = 7.27 m
-APF murni : MACET (minimum lokal) di (120.9, 121.4) m, sisa jarak ke tujuan = 111.5 m
-Garis lurus awal-tujuan = 282.8 m; A*-APF = 95.6% panjang A*, total belok turun 61.1%

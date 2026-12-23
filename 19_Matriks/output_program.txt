@@ -1,6 +1,0 @@
-K = [[3, 2], [5, 7]], det(K) = 11, det^-1 mod 256 = 163, K^-1 = [[117, 186], [209, 233]], K x K^-1 mod 256 = [[1, 0], [0, 1]]
-Citra 121x160x3 (tinggi ganjil -> dipadding menjadi 122 baris)
-Dekripsi dengan kunci benar sama persis dengan citra asli: True
-  Kanal R citra asli       : entropi 7.068 bit (maks 8) | korelasi piksel vertikal +0.961
-  Kanal R citra terenkripsi: entropi 7.961 bit (maks 8) | korelasi piksel vertikal +0.004
-Kesimpulan: perkalian matriks kunci mod 256 mengacak piksel; dengan K^-1 citra kembali utuh.

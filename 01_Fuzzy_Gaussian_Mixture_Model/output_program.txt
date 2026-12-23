@@ -1,5 +1,0 @@
-Citra simulasi 60x60 piksel, 3 band, 3 kelas: ['Air', 'Vegetasi', 'Lahan terbangun']
-  Akurasi FGMM tanpa prior spasial    :  79.00 %
-  Akurasi FGMM + HMRF (metode jurnal) :  99.25 %
-Kesimpulan: prior HMRF membuat label piksel konsisten dengan tetangganya,
-sehingga segmentasi citra yang ber-noise menjadi jauh lebih rapi dan akurat.

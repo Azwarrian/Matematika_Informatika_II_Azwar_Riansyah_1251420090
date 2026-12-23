@@ -1,8 +1,0 @@
-21 dokumen, kosakata 691 kata
-  S01 vs S17 (menyalin 90% kata): kemiripan  92.3% (sudut 22.6 derajat) -> tinggi
-  S04 vs S18 (menyalin 70% kata): kemiripan  77.4% (sudut 39.3 derajat) -> tinggi
-  S07 vs S19 (menyalin 50% kata): kemiripan  41.1% (sudut 65.8 derajat) -> sedang
-  S10 vs S20 (menyalin 30% kata): kemiripan  23.3% (sudut 76.5 derajat) -> rendah
-  S13 vs S21 (menyalin 15% kata): kemiripan   9.4% (sudut 84.6 derajat) -> rendah
-  Pasangan dokumen asli (bukan jiplakan): rata-rata 2.1%, maks 14.6%
-  Urutan kata S01 diacak: kemiripan VSM = 100.0% (VSM tidak memperhatikan urutan kata)

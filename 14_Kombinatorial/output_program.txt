@@ -1,9 +1,0 @@
-huruf kecil              (n = 26): L=6: < 1 detik | L=8: 20.9 detik | L=12: 110.5 hari | L=16: 138.3 ribu tahun
-huruf kecil + besar      (n = 52): L=6: 2.0 detik | L=8: 1.5 jam | L=12: 1.2 ribu tahun | L=16: 9.1 miliar tahun
-huruf + angka            (n = 62): L=6: 5.7 detik | L=8: 6.1 jam | L=12: 10.2 ribu tahun | L=16: 151.2 miliar tahun
-huruf + angka + simbol   (n = 94): L=6: 1.1 menit | L=8: 7.1 hari | L=12: 1.5 juta tahun | L=16: 117.8 triliun tahun
-Entropi password 12 karakter lengkap: H = L log2(n) = 12 x log2(94) = 78.7 bit
-Permutasi: 8 huruf kecil tanpa huruf berulang P(26, 8) = 62,990,928,000  (dengan berulang 26^8 = 208,827,064,576)
-Kombinasi: memilih 2 dari 8 posisi untuk angka C(8, 2) = 28
-Inklusi-eksklusi (62 karakter, L = 8): 218,340,105,584,896 - 53,459,728,531,456 - 100,000,000 = 164,880,277,053,440 (75.52% dari semua password)
-Kesimpulan: n^L naik eksponensial terhadap L, jadi panjang password paling menentukan keamanan.

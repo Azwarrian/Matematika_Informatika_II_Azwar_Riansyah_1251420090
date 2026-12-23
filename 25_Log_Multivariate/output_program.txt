@@ -1,5 +1,0 @@
-Rata-rata latih: CPU 45.1%, Jaringan 30.1 MB/s; korelasi = 0.853
-  Univariat  : log(epsilon) = -11.664 | precision  58.8% recall  50.0% F1  54.1% | deteksi ekstrem 100.0%, pola janggal   0.0%
-  Multivariat: log(epsilon) = -12.855 | precision  98.4% recall 100.0% F1  99.2% | deteksi ekstrem 100.0%, pola janggal 100.0%
-Kesimpulan: model multivariat memakai kovarians sehingga VM yang melawan pola korelasi
-CPU-jaringan ikut terdeteksi. Bentuk log mengubah perkalian peluang menjadi penjumlahan (anti underflow).

@@ -1,6 +1,0 @@
-Citra 100x100 piksel = 9.00 km2
-  Tahun 2015: Air / awan 0.47 km2, Non-vegetasi 1.94 km2, Vegetasi jarang 1.51 km2, Vegetasi rapat 5.08 km2
-  Tahun 2020: Air / awan 0.44 km2, Non-vegetasi 1.29 km2, Vegetasi jarang 1.42 km2, Vegetasi rapat 5.86 km2
-Luas lahan hijau 2015 = 6.59 km2, 2020 = 7.28 km2
-Perubahan = +0.68 km2 = +10.36%   (jurnal: Kota Bogor +4,46 km2)
-Catatan: citra 2020 dibuat 15% lebih terang, tetapi NDVI (rasio) tidak terpengaruh.

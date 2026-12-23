@@ -1,6 +1,0 @@
-N =  500: jarak dihitung per query HNSW =  211.5 (brute force 500), recall@10 = 100.0% | titik per lapisan [500, 65, 4, 1]
-N = 1000: jarak dihitung per query HNSW =  243.2 (brute force 1000), recall@10 = 100.0% | titik per lapisan [1000, 112, 11]
-N = 2000: jarak dihitung per query HNSW =  266.9 (brute force 2000), recall@10 =  99.8% | titik per lapisan [2000, 273, 33, 6, 1]
-N = 4000: jarak dihitung per query HNSW =  284.5 (brute force 4000), recall@10 =  99.9% | titik per lapisan [4000, 537, 69, 7, 2]
-Kesimpulan: HNSW hanya menghitung jarak ke sebagian kecil vektor, sehingga pencarian
-tetap cepat walau data bertambah besar, dengan recall yang tinggi.
